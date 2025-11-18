@@ -1,0 +1,25 @@
+{
+  "appId": "com.instagramdmsender.app",
+  "productName": "Instagram DM Sender",
+  "directories": {
+    "buildResources": "build",
+    "output": "dist"
+  },
+  "files": [
+    "build/**/*",
+    "main.js",
+    "preload.js",
+    "package.json"
+  ],
+  "mac": {
+    "category": "public.app-category.social-networking",
+    "target": ["dmg", "zip"]
+  },
+  "win": {
+    "target": ["nsis", "portable"]
+  },
+  "linux": {
+    "target": ["AppImage", "deb"]
+  }
+}
+
